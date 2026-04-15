@@ -4,14 +4,13 @@
   <h1>Hi, welcome!</h1>
   <h2>About Me</h2>
   <p>
-    I'm a <b>Prague-based</b> passionate <b>Python</b> developer with a strong interest in machine learning, data science, and backend development.
-    My main programming language is Python, and I love working on projects that involve leveraging the power of data.
+    I'm a Prague-based passionate Data Engineer with a strong interest in data engineering, machine learning, python, and cloud technologies.
+    I love working on projects that involve leveraging the power of data.
   </p>
   <h2>Skills and Expertise</h2>
   <ul>
+    <li>Data Engineering</li>
     <li>Machine Learning</li>
-    <li>Data Science</li>
-    <li>Backend Development</li>
     <li>Python</li>
   </ul>
   <h2>Projects</h2>
