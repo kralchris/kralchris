@@ -15,14 +15,11 @@
   </ul>
   <h2>Projects</h2>
   <p>
-    Here are some of the projects I've worked on:
-    <ul>
-      <li>Project 1: [I will update this section later]</li>
-    </ul>
+    
   </p>
   <h2>Contact Me</h2>
   <p>
-    Feel free to reach out to me via email at [kristijan.sarin@gmail.com] for professional inquiries.
+    
   </p>
 </body>
 </html>
